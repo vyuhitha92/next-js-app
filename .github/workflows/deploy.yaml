@@ -1,5 +1,4 @@
 
-
 name: Deploy
 
 on:
@@ -26,3 +25,4 @@ jobs:
 
       - name: Push Docker image
         run: docker push ${{ secrets.DOCKERHUB_USERNAME }}/nextjs-app:latest
+
